@@ -1,0 +1,8 @@
+# Hugo specific
+/public/
+/resources/
+/node_modules/
+
+# Hugo cache
+/.hugo_build.lock
+/.hugo_cache/
